@@ -1,0 +1,7 @@
+# Settings read by the cheshire-skills tools (see "Library settings" in their README).
+
+[images]
+# Imported and rejected PNGs are stored as AVIF; each PNG is kept in _originals/,
+# which Git ignores.
+format = "avif"
+quality = 80

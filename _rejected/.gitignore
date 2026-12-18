@@ -1,0 +1,3 @@
+# Rejected images are kept in Git in this gallery.
+# Keep this file: gallery sidecar reject writes one that ignores
+# everything only when it's missing.

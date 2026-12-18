@@ -1,0 +1,9 @@
+# Images waiting to be imported; the folder itself stays, since the tools save into it.
+_incoming/*
+!_incoming/images/
+_incoming/images/*
+!_incoming/images/.gitkeep
+
+# The published site (a worktree of the gh-pages branch) and the export's cache.
+_site/
+_cache/
