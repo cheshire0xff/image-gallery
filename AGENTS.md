@@ -77,5 +77,23 @@ covered; never sandals or bare feet. Or frame the picture so the feet are out of
 ## Git and publishing
 
 - Commit only when the owner asks, and push only with the owner's OK.
-- Publishing the site isn't set up yet. Until it is, don't publish anything: tell the
-  owner that `gallery view` shows the gallery locally.
+
+### Publishing the site
+
+The site is published with GitHub Pages from the `gh-pages` branch, at
+https://cheshire0xff.github.io/image-gallery/. That branch holds only the export, and
+`_site/` is a worktree of it, which `main` ignores. Publish only when the owner asks:
+
+1. Run `git status`. The site should show what is committed on `main`: if anything in
+   `gallery/` isn't committed, ask the owner whether to commit it first.
+2. If `_site/` is missing, as in a fresh clone, add it back with
+   `git fetch origin gh-pages` and `git worktree add _site gh-pages`.
+3. Run `gallery export _site --palette graphite`. Never edit, add or remove files in
+   `_site/` by hand.
+4. Give the owner the export's summary. If it wrote or removed nothing, stop: there is
+   nothing to publish.
+5. Commit: `git -C _site add -A`, then `git -C _site commit -m "Publish <what changed>"`.
+6. Push with `git -C _site push origin gh-pages` only once the owner says so. Pages updates
+   the site a minute or two later.
+
+Never force-push `gh-pages`, or rewrite its history, without the owner's go-ahead.
