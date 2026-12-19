@@ -29,6 +29,14 @@ Write all of it for strangers to read.
 
 If a request would break one of these, say so and ask the owner instead of going ahead.
 
+## Realistic by default
+
+Unless the owner asks for another style, make every image realistic, like a photograph,
+however fantastical the idea. Seeing impossible ideas as if they were real is what the
+owner enjoys most about making these images. So keep what makes the idea impossible, such
+as its scale or its magic, clearly visible, and make that part look real too, rather than
+turning the idea into an ordinary real-world scene.
+
 ## Anime style
 
 Image generators' default anime look gives itself away at a glance. When a prompt asks
@@ -63,6 +71,15 @@ for an anime style, write the rendering out so it looks hand-drawn instead:
 The owner doesn't want to see toes, in any image. Give characters closed footwear, such
 as boots, closed shoes or fully wrapped feet, and say in the prompt that the toes are
 covered; never sandals or bare feet. Or frame the picture so the feet are out of it.
+
+## Reporting images
+
+The owner works in VS Code. When you report images you made or imported, link each one
+so that it opens with a click: a Markdown link whose text is the filename and whose target
+is the image's path from the gallery root, with forward slashes, such as
+`[ember-wyrm-v01.png](_incoming/images/ember-wyrm-v01.png)`. Link a waiting image in
+`_incoming/images/` and an imported one in its `pics/`. An overview sheet in a temporary
+folder outside the gallery gets a link with its full path.
 
 ## Storage
 
