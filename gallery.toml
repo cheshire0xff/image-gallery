@@ -5,3 +5,8 @@
 # which Git ignores.
 format = "avif"
 quality = 80
+
+[hdr]
+# HDR copies for gallery view, made by `gallery hdr` into _cache/, which Git ignores;
+# gallery export never publishes them. Theia's sdr-to-hdr writes Ultra HDR JPEGs.
+command = ["theia-cli", "sdr-to-hdr", "--folder", "{output_folder}", "{input}"]
